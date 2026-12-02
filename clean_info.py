@@ -1,4 +1,5 @@
-"""Remove IP information and automatic_captions from *.info.json files in this script's folder.
+"""Remove IP information and automatic_captions from info.json files recursively.
+Remove selected authentication and tracking cookies from TwitCasting records.
 Twitch VOD IDs (v followed by at least seven digits) are skipped.
 Files are overwritten without backup. Requires Python 3.9+."""
 
@@ -8,6 +9,7 @@ import os
 import re
 import tempfile
 from pathlib import Path
+from urllib.parse import urlsplit
 
 FOLDER = Path(__file__).resolve().parent
 IP_FIELDS = {
@@ -24,6 +26,74 @@ IPV4 = re.compile(r"(?<![\w.])(?:\d{1,3}\.){3}\d{1,3}(?![\w.])")
 IPV6 = re.compile(
     r"(?<![\w])(?:[0-9a-fA-F]{0,4}:){2,}(?:[0-9a-fA-F]{0,4})?(?![\w])"
 )
+
+
+TWITCASTING_COOKIES = {"tc_ss", "tc_id", "did", "mfadid"}
+COOKIE_ATTRIBUTES = {
+    "domain", "path", "expires", "max-age", "secure", "httponly",
+    "samesite", "priority", "partitioned", "version", "comment",
+}
+
+
+def is_twitcasting(data):
+    if not re.fullmatch(r"[0-9]+", str(data.get("id", ""))):
+        return False
+    for key in ("extractor", "extractor_key"):
+        if str(data.get(key, "")).lower() in {"twitcasting", "twitcastinglive"}:
+            return True
+    domain = str(data.get("webpage_url_domain", "")).lower().rstrip(".")
+    if domain == "twitcasting.tv" or domain.endswith(".twitcasting.tv"):
+        return True
+    for key in ("webpage_url", "original_url"):
+        try:
+            host = (urlsplit(str(data.get(key, ""))).hostname or "").lower().rstrip(".")
+        except ValueError:
+            continue
+        if host == "twitcasting.tv" or host.endswith(".twitcasting.tv"):
+            return True
+    return False
+
+
+def scrub_cookie_string(value):
+    # yt-dlp serializes multiple cookies and their attributes in one string.
+    kept = []
+    dropping = False
+    removed = False
+    for part in value.split(";"):
+        token = part.strip()
+        name, sep, _ = token.partition("=")
+        name = name.strip().lower()
+        if not token:
+            if not dropping:
+                kept.append(part)
+            continue
+        if name in TWITCASTING_COOKIES and sep:
+            dropping = True
+            removed = True
+            continue
+        if dropping and name in COOKIE_ATTRIBUTES:
+            continue
+        dropping = False
+        kept.append(part)
+    if not removed:
+        return value
+    return "; ".join(part.strip() for part in kept if part.strip())
+
+
+def scrub_twitcasting_cookies(value, in_cookie=False):
+    if isinstance(value, dict):
+        return {
+            key: scrub_twitcasting_cookies(
+                item, in_cookie or key.lower() in {"cookies", "cookie"}
+            )
+            for key, item in value.items()
+            if key.lower() not in TWITCASTING_COOKIES
+        }
+    if isinstance(value, list):
+        return [scrub_twitcasting_cookies(item, in_cookie) for item in value]
+    if isinstance(value, str) and in_cookie:
+        return scrub_cookie_string(value)
+    return value
 
 
 def scrub_string(value):
@@ -58,13 +128,14 @@ def scrub(value):
 
 def process(path):
     text = path.read_text(encoding="utf-8-sig")
-    # Inspect only the first ID field, including compact single-line JSON.
-    first_id = re.search(r'"id": "([^"\r\n]*)"', text)
-    if first_id and re.fullmatch(r'v[0-9]{7,}', first_id.group(1)):
+    data = json.loads(text)
+    # Inspect the top-level ID regardless of JSON formatting or field order.
+    if re.fullmatch(r"v[0-9]{7,}", str(data.get("id", ""))):
         return
 
-    data = json.loads(text)
     cleaned = scrub(data)
+    if is_twitcasting(data):
+        cleaned = scrub_twitcasting_cookies(cleaned)
     cleaned.pop("automatic_captions", None)
     if cleaned == data:
         return
