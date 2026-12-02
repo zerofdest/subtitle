@@ -1,0 +1,3119 @@
+{
+  "id": "h7RgiwLc054",
+  "title": "【 ニチアサ 】みなさん、朝ですよ【 ぶいすぽっ！ / 小森めと 】",
+  "formats": [
+    {
+      "format_id": "sb3",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L0/default.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLD-414whPKXlO0NAJGebg046vYi4A",
+      "width": 48,
+      "height": 27,
+      "fps": 0.012448649321548612,
+      "rows": 10,
+      "columns": 10,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L0/default.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLD-414whPKXlO0NAJGebg046vYi4A",
+          "duration": 8033.0
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "resolution": "48x27",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb3 - 48x27 (storyboard)"
+    },
+    {
+      "format_id": "sb2",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M$M.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+      "width": 80,
+      "height": 45,
+      "fps": 0.10021162703846632,
+      "rows": 10,
+      "columns": 10,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M0.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M1.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M2.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M3.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M4.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M5.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M6.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M7.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 997.8881987577639
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L1/M8.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLC8uaVNCui5aynTxVnL2-U0mAHbAQ",
+          "duration": 49.89440993788867
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "resolution": "80x45",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb2 - 80x45 (storyboard)"
+    },
+    {
+      "format_id": "sb1",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M$M.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+      "width": 160,
+      "height": 90,
+      "fps": 0.10021162703846632,
+      "rows": 5,
+      "columns": 5,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M0.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M1.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M2.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M3.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M4.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M5.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M6.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M7.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M8.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M9.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M10.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M11.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M12.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M13.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M14.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M15.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M16.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M17.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M18.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M19.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M20.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M21.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M22.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M23.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M24.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M25.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M26.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M27.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M28.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M29.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M30.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M31.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 249.47204968944098
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L2/M32.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLDJJHHl23J9DGtAMd_koSowWt3Vug",
+          "duration": 49.89440993788867
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "resolution": "160x90",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb1 - 160x90 (storyboard)"
+    },
+    {
+      "format_id": "sb0",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M$M.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+      "width": 320,
+      "height": 180,
+      "fps": 0.10021162703846632,
+      "rows": 3,
+      "columns": 3,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M0.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M1.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M2.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M3.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M4.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M5.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M6.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M7.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M8.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M9.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M10.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M11.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M12.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M13.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M14.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M15.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M16.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M17.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M18.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M19.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M20.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M21.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M22.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M23.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M24.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M25.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M26.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M27.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M28.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M29.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M30.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M31.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M32.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M33.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M34.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M35.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M36.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M37.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M38.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M39.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M40.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M41.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M42.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M43.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M44.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M45.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M46.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M47.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M48.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M49.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M50.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M51.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M52.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M53.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M54.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M55.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M56.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M57.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M58.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M59.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M60.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M61.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M62.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M63.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M64.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M65.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M66.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M67.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M68.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M69.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M70.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M71.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M72.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M73.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M74.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M75.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M76.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M77.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M78.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M79.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M80.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M81.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M82.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M83.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M84.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M85.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M86.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M87.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M88.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 89.80993788819876
+        },
+        {
+          "url": "https://i.ytimg.com/sb/h7RgiwLc054/storyboard3_L3/M89.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiE5KbSBg==&sigh=rs$AOn4CLCUwsTQnZA_t-8MNl4rBPuE17-h9A",
+          "duration": 39.91552795031021
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "resolution": "320x180",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb0 - 320x180 (storyboard)"
+    },
+    {
+      "format_id": "233",
+      "format_note": "Default, low",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/233/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D48985370%3Bdur%3D8033.128%3Bgir%3Dyes%3Bitag%3D139%3Blmt%3D1783721854933627/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAKOYqnkNfaKi52h29RxxkGn0xvPUGFIOE0dkm7g7Rcn8AiB7v0vXqqSmtzDSVT3fty18mwrNLVK6_XXlecgUa25Ncw%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRgIhANhD7I-vR3QKp584rCeEyul2PbGaEOCjn1TVs26iamTcAiEAuSG4JDiJddx8O6gRPDnSC5VerwPtjnGbwCkNlxrwqjY%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "language": "ja",
+      "ext": "mp4",
+      "protocol": "m3u8_native",
+      "quality": -1,
+      "has_drm": false,
+      "vcodec": "none",
+      "source_preference": 0,
+      "available_at": 1796226080,
+      "audio_ext": "mp4",
+      "video_ext": "none",
+      "vbr": 0,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "233 - audio only (Default, low)"
+    },
+    {
+      "format_id": "234",
+      "format_note": "Default, high",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/234/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D130007457%3Bdur%3D8033.082%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1783723860135084/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAJ36JDTu_9xVuqa2KZ5exZ1Kp-Pg00zMMufGTtPNIROWAiEAzxNY_EE6fYvm4thbntoRo9sXExaTVT-fSts678FZAUg%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRgIhAN15UuPJus07X3QMXDbnLgw22AUDV28PpdWgvlvN9IVVAiEAsQSL2VZNpUlpUSgol8IT0jKHX-ZR5Fp95eQnwh3pKIY%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "language": "ja",
+      "ext": "mp4",
+      "protocol": "m3u8_native",
+      "quality": -1,
+      "has_drm": false,
+      "vcodec": "none",
+      "source_preference": 1,
+      "available_at": 1796226080,
+      "audio_ext": "mp4",
+      "video_ext": "none",
+      "vbr": 0,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "234 - audio only (Default, high)"
+    },
+    {
+      "asr": 22050,
+      "filesize": 48985368,
+      "format_id": "139-drc",
+      "format_note": "low, DRC",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 1.5,
+      "has_drm": false,
+      "tbr": 48.783,
+      "filesize_approx": 48985010,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.5",
+      "container": "m4a_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247685&ei=JTwQa_acGImAvcAPrt-84AM&id=o-ALElcB4HYxA8L1YQpeAG-xyl-7xarfqaXjcf09weB3IT&itag=139&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=252&met=1796226085%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb-43B4vEGdlGdanfEduOj1KzqIVitZ0yDJ9V98lW6B308VU2oYMC8e8j65VXCDzmbAHjCtKD5G-&spc=nfZ8Zpjd0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxR2q&vprv=1&svpuc=1&xtags=drc%3D1&mime=audio%2Fmp4&rqh=1&gir=yes&clen=48985368&dur=8033.128&lmt=1783726034496880&mt=1796225663&fvip=4&epbp=1&keepalive=yes&fexp=51565115%2C52338434%2C52390981&c=VISIONOS&txp=4432534&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cxtags%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgUH5LxQ68zuIveUBrynprTmqhoMPr6imbqZ1XkcTl2zQCIGQzi9Y6GLrFKb1mRjDmycNKmVxc1L1CliGKuIAG2e3p&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgKSSim4T6qpBfMhlnfTq2kTrUKjjyjSe4unt0dXM_6DkCIB8rPF5IuEnD1hQWH_nKqHFtmAj9So28UVzgorZRsyGO",
+      "available_at": 1796226080,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 48.783,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "139-drc - audio only (low, DRC)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 52277231,
+      "format_id": "249-drc",
+      "format_note": "low, DRC",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 1.5,
+      "has_drm": false,
+      "tbr": 52.062,
+      "filesize_approx": 52277152,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=249&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&xtags=drc%3D1&mime=audio%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=52277231&dur=8033.061&lmt=1783214948663709&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=3308224&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cxtags%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgMVx1EzZsGdTLEBDQ3Ot0BUDD8TE6yBH7-U0f4MJ_-TkCIF_1ys54J0cWteXRVaFYesNHbAzwhC0D91iaElWgztdp&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 52.062,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "249-drc - audio only (low, DRC)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 67411280,
+      "format_id": "250-drc",
+      "format_note": "low, DRC",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 1.5,
+      "has_drm": false,
+      "tbr": 67.133,
+      "filesize_approx": 67410435,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=250&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&xtags=drc%3D1&mime=audio%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=67411280&dur=8033.061&lmt=1783214948715423&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=3308224&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cxtags%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgCRjo_vKeg2nFoi5reQIB0pPTV-yKzVR5cZsFYOuA6gYCIQCHUlzODgkDHKoXjhbpYYjPwcCkYZ4uLEOKXk9tEh5gLQ%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 67.133,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "250-drc - audio only (low, DRC)"
+    },
+    {
+      "asr": 22050,
+      "filesize": 48985370,
+      "format_id": "139",
+      "format_note": "low",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 2.0,
+      "has_drm": false,
+      "tbr": 48.783,
+      "filesize_approx": 48985010,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.5",
+      "container": "m4a_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247685&ei=JTwQa_acGImAvcAPrt-84AM&id=o-ALElcB4HYxA8L1YQpeAG-xyl-7xarfqaXjcf09weB3IT&itag=139&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=252&met=1796226085%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb-43B4vEGdlGdanfEduOj1KzqIVitZ0yDJ9V98lW6B308VU2oYMC8e8j65VXCDzmbAHjCtKD5G-&spc=nfZ8Zpjd0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxR2q&vprv=1&svpuc=1&mime=audio%2Fmp4&rqh=1&gir=yes&clen=48985370&dur=8033.128&lmt=1783721854933627&mt=1796225663&fvip=4&epbp=1&keepalive=yes&fexp=51565115%2C52338434%2C52390981&c=VISIONOS&txp=4432534&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgYRvd6OmRKnFGFoyrrxCKa6L1NTsumDVFMzpMvmjH4m8CIHKsWnoQr4IEy5hwSyeGumnIV83PkihpnrEKSO_Xpzcx&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgKSSim4T6qpBfMhlnfTq2kTrUKjjyjSe4unt0dXM_6DkCIB8rPF5IuEnD1hQWH_nKqHFtmAj9So28UVzgorZRsyGO",
+      "available_at": 1796226080,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 48.783,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "139 - audio only (low)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 52076567,
+      "format_id": "249",
+      "format_note": "low",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 2.0,
+      "has_drm": false,
+      "tbr": 51.862,
+      "filesize_approx": 52076326,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=249&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=audio%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=52076567&dur=8033.061&lmt=1783214924445348&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=3308224&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhALF5PPgyil_l2Dd3uSNz3XvNrUyJwnwl3VqfL7eaRHxGAiAPLQj4O7yKtZK5ygKRX2df8XFSxNlV49XKSqiQuiGGuQ%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 51.862,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "249 - audio only (low)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 67275775,
+      "format_id": "250",
+      "format_note": "low",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 2.0,
+      "has_drm": false,
+      "tbr": 66.998,
+      "filesize_approx": 67274877,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=250&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=audio%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=67275775&dur=8033.061&lmt=1783214924438265&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=3308224&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgElo1akoNYDyJkrDsUJmxfLfj0x_YbC4HEhuzUVF9_mQCIQCgVVdOyM70qp1sL8ZbzkJgz9WTA4hwQ6eaIKncaBxJ1g%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 66.998,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "250 - audio only (low)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 130007446,
+      "format_id": "140-drc",
+      "format_note": "medium, DRC",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 2.5,
+      "has_drm": false,
+      "tbr": 129.472,
+      "filesize_approx": 130007399,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "container": "m4a_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=140&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&xtags=drc%3D1&mime=audio%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=130007446&dur=8033.082&lmt=1783727423512093&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cxtags%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhAMACLvF4n6I5Nht-jPAIA014xKBElnPshT1jXohtzSRUAiBBvJP0S5SqIz01Bp7aY_lu_tVMNICUqArDjLspelr8AA%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.472,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-drc - audio only (medium, DRC)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 130390688,
+      "format_id": "251-drc",
+      "format_note": "medium, DRC",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 2.5,
+      "has_drm": false,
+      "tbr": 129.854,
+      "filesize_approx": 130390637,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&xtags=drc%3D1&mime=audio%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=130390688&dur=8033.061&lmt=1783214948655636&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=3308224&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cxtags%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgS845Zk1RdRrJ8679dJi3VXWn3jhvGittdjglKOh8tzwCIQCPWRGUbD_J6d282LkEkBuLOEyNBbssPUEFcdBtDcDzyA%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.854,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-drc - audio only (medium, DRC)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 130007457,
+      "format_id": "140",
+      "format_note": "medium",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.472,
+      "filesize_approx": 130007399,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "container": "m4a_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=140&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=audio%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=130007457&dur=8033.082&lmt=1783723860135084&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgOxpldL1seqbJjTWPFoqxCGuSFHicGjK_swTKHgXGTMsCIHwswLtx9scYEtkKJYG20Zx5MAm3lzTTa43G0XreybuD&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.472,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140 - audio only (medium)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 130195711,
+      "format_id": "251",
+      "format_note": "medium",
+      "source_preference": -1,
+      "audio_channels": 2,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.659,
+      "filesize_approx": 130194832,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=audio%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=130195711&dur=8033.061&lmt=1783214924449790&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=3308224&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgJrilLqkylRXavoN8dN0wtImF4r4E7HTTE5VZJ3MEXSsCIDomWPwzXVXhGaFCOF0zF_4j7gpkxFwCfPsQYaIXFRSG&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.659,
+      "resolution": "audio only",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251 - audio only (medium)"
+    },
+    {
+      "format_id": "602",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/602/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D26566838%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D598%3Blmt%3D1783284334144264/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIgVhdAZlXx9EFrzYzHC41Sw4SfodJg7ZxorpK9CelqRSECIQD-M_nNfbZdh635nu1LsJt72ARWpc7hFYLnITqPHrZ6bg%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRAIgUgPkT0_hYCUirNWiPraUeGaqaX4OaWEphsHmr_rs7n0CICj2cKE2xfc7u72WyCSMS5JerQO2FhAsP-gP1GKxyL2t/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 133.865,
+      "ext": "mp4",
+      "fps": 15.0,
+      "protocol": "m3u8_native",
+      "quality": 0,
+      "has_drm": false,
+      "width": 256,
+      "height": 144,
+      "vcodec": "vp09.00.10.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 133.865,
+      "resolution": "256x144",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "602 - 256x144"
+    },
+    {
+      "format_id": "269",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/269/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D55849832%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D160%3Blmt%3D1783802567877372/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAOWKNVjIVP53ie-H1anNETj5zpbVttO8XTN7kYPyC6K8AiEAzX4LpJirjDpmt3wA11nFrS4Cl34FQLgH7EyX6ZFvJgQ%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRAIgFhA1lGGfoFrgzVaG2ASmJ8vUC3BcpIbYIXqo6NUN5CcCIBu9Ec9zWdJzgpkzLT8tRklE-rAOzg8fUZZMBZFPIQ6N/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 155.389,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 0,
+      "has_drm": false,
+      "width": 256,
+      "height": 144,
+      "vcodec": "avc1.4D400C",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 155.389,
+      "resolution": "256x144",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "269 - 256x144"
+    },
+    {
+      "filesize": 55849832,
+      "format_id": "160",
+      "format_note": "144p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 144,
+      "quality": 0.0,
+      "has_drm": false,
+      "tbr": 55.62,
+      "filesize_approx": 55849425,
+      "width": 256,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.4D400C",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=160&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=55849832&dur=8032.999&lmt=1783802567877372&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgAsWLz98-9MDrNh3nj2ZajiAozW9WApUxJzvEJ1igzZ8CICt7NPHD9M6Nl81ktYudow9UcZLEmXQw5M6Wc-0Zg7zs&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 55.62,
+      "resolution": "256x144",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "160 - 256x144 (144p)"
+    },
+    {
+      "format_id": "603",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/603/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D70748443%3Bdur%3D8033.000%3Bgir%3Dyes%3Bitag%3D278%3Blmt%3D1783294310570460/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAPQ6o3-TE4RapKlJfdBiA899n-gjsFI74oAozoBF89pQAiEAgpqEcKITw_40Bd5KmIJMgXJOp8RFFX94DGCB7f1-Wq0%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAI-CCyeEUXbaVY-JjVMdrW8YN6ndHoKd8WXHOwoEOCXkAiBKXW58FZ_IzDa6Japty2y1u2199yIDcVp1f9rQpZ4jeA%3D%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 165.694,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 0,
+      "has_drm": false,
+      "width": 256,
+      "height": 144,
+      "vcodec": "vp09.00.11.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 165.694,
+      "resolution": "256x144",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "603 - 256x144"
+    },
+    {
+      "filesize": 70748443,
+      "format_id": "278",
+      "format_note": "144p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 144,
+      "quality": 0.0,
+      "has_drm": false,
+      "tbr": 70.457,
+      "filesize_approx": 70747635,
+      "width": 256,
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=278&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=70748443&dur=8033.000&lmt=1783294310570460&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgd-oeOrxA0X_RVlWy0cgUijxsc3sje7qG43moyC7Nt9kCIAhEuwJFyj5CTXMTheE2wb6NkxJgPU8PeRtvkcUhg6R8&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "webm",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 70.457,
+      "resolution": "256x144",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "278 - 256x144 (144p)"
+    },
+    {
+      "filesize": 69093116,
+      "format_id": "394",
+      "format_note": "144p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 144,
+      "quality": 0.0,
+      "has_drm": false,
+      "tbr": 68.809,
+      "filesize_approx": 69092828,
+      "width": 256,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "av01.0.00M.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=394&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=69093116&dur=8032.999&lmt=1783355521587207&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=443G534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRgIhAOmLAVYHSpVEbVrz2EYI2zqJ6UzPNgqiSS5HULrIOh9IAiEA84epQNZhcp9vxFR2Zr3gQ0qZY7-Gs05k2bz2sg5I_Q8%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 68.809,
+      "resolution": "256x144",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "394 - 256x144 (144p)"
+    },
+    {
+      "format_id": "229",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/229/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D116904361%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D133%3Blmt%3D1783802572902165/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRAIgEqhirlthb5a6lC3n-IjnuoQ_A4mkSgKqxVEUqC5ego0CIFMCVuew4nFdTQiwUCSFpyI6MPbMhgsN5ywE7Ha1Cl8X/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhANzuJjzURT4rF7JeVYY08DGh2Dy4d9Aq_pvDHs3AYf8zAiBvPU-i8o_sQ0pD1Fkw0E0yG2BBPrPPga-82B-eB95TkA%3D%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 265.136,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 5,
+      "has_drm": false,
+      "width": 426,
+      "height": 240,
+      "vcodec": "avc1.4D4015",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 265.136,
+      "resolution": "426x240",
+      "aspect_ratio": 1.77,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "229 - 426x240"
+    },
+    {
+      "filesize": 116904361,
+      "format_id": "133",
+      "format_note": "240p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 240,
+      "quality": 5.0,
+      "has_drm": false,
+      "tbr": 116.424,
+      "filesize_approx": 116904234,
+      "width": 426,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.4D4015",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=133&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=116904361&dur=8032.999&lmt=1783802572902165&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRgIhAMZYjsbSo67NwW-ujMT0HvEKSrM5lrOmWVnh-err0coVAiEAtHeI0YFz07TMeIi3c5bLytL_nSgimA0T3dhGQng9VCg%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 116.424,
+      "resolution": "426x240",
+      "aspect_ratio": 1.77,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "133 - 426x240 (240p)"
+    },
+    {
+      "format_id": "604",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/604/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D130280020%3Bdur%3D8033.000%3Bgir%3Dyes%3Bitag%3D242%3Blmt%3D1783294530991554/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAO3y4i7-ZSkbAESgmJ3ffUKfVT1deLPqTfsxXw8g7fQgAiEA4YOgSLwevcGV4ieh4_fgbEa6m9igUjc0hvfZQcmSv_s%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRgIhAJpyvgsaN1h_gEh8_BCZLiguX6l3gWMRxDtIyIoyBREpAiEAq6pjGXja_gBql0i-OMcmZtVU_8ibQBksCTDvXjZ4x2w%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 242.39,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 5,
+      "has_drm": false,
+      "width": 426,
+      "height": 240,
+      "vcodec": "vp09.00.20.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 242.39,
+      "resolution": "426x240",
+      "aspect_ratio": 1.77,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "604 - 426x240"
+    },
+    {
+      "filesize": 130280020,
+      "format_id": "242",
+      "format_note": "240p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 240,
+      "quality": 5.0,
+      "has_drm": false,
+      "tbr": 129.744,
+      "filesize_approx": 130279194,
+      "width": 426,
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=242&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=130280020&dur=8033.000&lmt=1783294530991554&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgej1h_kxmY5DRWU7A-LqAsq9xSM8RgEzImUCeNNTgsy0CIGowoZSqlW9u8bSFvphh-w2XDQ34sO0XN1FtR9DEdUjo&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "webm",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 129.744,
+      "resolution": "426x240",
+      "aspect_ratio": 1.77,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "242 - 426x240 (240p)"
+    },
+    {
+      "filesize": 129567526,
+      "format_id": "395",
+      "format_note": "240p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 240,
+      "quality": 5.0,
+      "has_drm": false,
+      "tbr": 129.035,
+      "filesize_approx": 129567253,
+      "width": 426,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "av01.0.00M.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=395&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=129567526&dur=8032.999&lmt=1783355646332281&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=443G534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhALdzoLuL-Qm2SU3FvVxoKaAeGPlwgH8_lfSBNs3EToFmAiBA1ikOPq0iFo0Gki_414euEse6buzaKfnXKVpThGuXdA%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 129.035,
+      "resolution": "426x240",
+      "aspect_ratio": 1.77,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "395 - 426x240 (240p)"
+    },
+    {
+      "format_id": "230",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/230/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D221626050%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D134%3Blmt%3D1783802538687608/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAJBVo85091iOji3xpqrj6fkmhTANtI-Lo3ADP66dDAO0AiEAilLsxfC7SWPTFkuHuauttKVD173A6NlnSYIFy7THQAE%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAIl-9N0-VUb4ew0wbtK2-7VQm-VqcXZBL37QdZ0nVDUiAiBCzJdx1LT00YdhfdQNRbvs8pF0b9m1qYwcWuBCVZoKNw%3D%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 524.764,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 6,
+      "has_drm": false,
+      "width": 640,
+      "height": 360,
+      "vcodec": "avc1.4D401E",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 524.764,
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "230 - 640x360"
+    },
+    {
+      "filesize": 221626050,
+      "format_id": "134",
+      "format_note": "360p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 360,
+      "quality": 6.0,
+      "has_drm": false,
+      "tbr": 220.715,
+      "filesize_approx": 221625421,
+      "width": 640,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.4D401E",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=134&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=221626050&dur=8032.999&lmt=1783802538687608&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhAPNi653Cf3nqe2vly1fMnTVCdvlWFoPyQm7C3lk-MmX3AiA2g1Kztwj53ezOeb7UlHJ8qjqDM8PECg_SIn1zBh_XiQ%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 220.715,
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "134 - 640x360 (360p)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 584383843,
+      "format_id": "18",
+      "format_note": "360p",
+      "source_preference": -1,
+      "fps": 30,
+      "audio_channels": 2,
+      "height": 360,
+      "quality": 6.0,
+      "has_drm": false,
+      "tbr": 581.977,
+      "filesize_approx": 584383620,
+      "width": 640,
+      "language": "ja",
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.42001E",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": "SDR",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_nUheg6I8UioCSb-T5UvF6I_zzOt-Eib5CR43CqLj1r2_ShfjiVLeGch5XOxnsdK31usJqB-am&spc=nfZ8ZuiyTBwnjnGBJ1Qbnhe5sNB90mBi4Zs&vprv=1&svpuc=1&mime=video%2Fmp4&ns=YDSLifRU38KySNGMTU3rl8Ma&rqh=1&gir=yes&clen=584383843&ratebypass=yes&dur=8033.082&lmt=1783802439480113&mt=1796225663&fvip=4&epbp=1&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4438534&n=EZ0Y1-CxSl1pUA&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&sig=AE0s2JYwRAIgUTzckgx3Xj2syM47Xyh5vOZz9PFSdjaEuRI7drWdKdkCIEmL1CwsvhDuvWyF1yYC47R9t86QZe0PRAsEgwbWRaW3&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "18 - 640x360 (360p)"
+    },
+    {
+      "format_id": "605",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/605/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D300873878%3Bdur%3D8033.000%3Bgir%3Dyes%3Bitag%3D243%3Blmt%3D1783294571080503/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAMXlLIe4WiT8k66dPYWxVitieR3YFKZymFxhqLzj8erQAiA8cIMl5__xJq-6IZ-mja-U-1llru9OwYl9-594Cym0PQ%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIgZsDIdQqh7bn7Z8Fgf-NqQXZgbJ2Qr2HBSaYIiM_--nkCIQDGiPdAM-1MkY6bwxF-WrPNV4tZWKrcuGDSP7DACv4VeA%3D%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 552.17,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 6,
+      "has_drm": false,
+      "width": 640,
+      "height": 360,
+      "vcodec": "vp09.00.21.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 552.17,
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "605 - 640x360"
+    },
+    {
+      "filesize": 300873878,
+      "format_id": "243",
+      "format_note": "360p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 360,
+      "quality": 6.0,
+      "has_drm": false,
+      "tbr": 299.637,
+      "filesize_approx": 300873002,
+      "width": 640,
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=243&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=300873878&dur=8033.000&lmt=1783294571080503&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgErxumkYVA0gVr71KtbPAX3TD9hjE2OmxY7PdQZ0fJywCIEIZIcLKGrZ9xpez8TwinTFv7GkDUlqX8Pe59I8jd7ws&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "webm",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 299.637,
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "243 - 640x360 (360p)"
+    },
+    {
+      "filesize": 262650068,
+      "format_id": "396",
+      "format_note": "360p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 360,
+      "quality": 6.0,
+      "has_drm": false,
+      "tbr": 261.571,
+      "filesize_approx": 262649947,
+      "width": 640,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "av01.0.01M.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=396&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=262650068&dur=8032.999&lmt=1783355647225836&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=443G534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhALXOXxjJNvCkFZokMNNImVc-sS8_anTYC1gZCuZ794ypAiAjOBs3XUveqa6WYbfiMDcPkTum9wN0rC57Z7a6E_NVIw%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 261.571,
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "396 - 640x360 (360p)"
+    },
+    {
+      "format_id": "231",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/231/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D418823459%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D135%3Blmt%3D1783802581442326/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRAIgfSY4sIga5BhOzMCfKfGdm3nT2wC2ZHy0pdAFCDQQL8YCICD3XnvnA0K5TU3ZtnP9UhnTQC6YLlaKcA3-uXfh0gtA/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRgIhAImiBF3A-Qs7Vq3xLf0uC34eRAA5RNZwSqV2uBjCMYKDAiEA7SMMpia79mp9Nik1qPZq_b6r7aOB3fBtM1tOX2tAWAU%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 748.089,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 7,
+      "has_drm": false,
+      "width": 854,
+      "height": 480,
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 748.089,
+      "resolution": "854x480",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "231 - 854x480"
+    },
+    {
+      "filesize": 418823459,
+      "format_id": "135",
+      "format_note": "480p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 480,
+      "quality": 7.0,
+      "has_drm": false,
+      "tbr": 417.102,
+      "filesize_approx": 418822493,
+      "width": 854,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=135&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=418823459&dur=8032.999&lmt=1783802581442326&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhAL08neXiPLs-FSYrhwlLGp2FGTrplfqXlKE7cdz45L4wAiBqRj96ROh9DXEjIuAWCl6L54ZN-R98_Q_8yPnFVLkLZQ%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 417.102,
+      "resolution": "854x480",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "135 - 854x480 (480p)"
+    },
+    {
+      "format_id": "606",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/606/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D475010331%3Bdur%3D8033.000%3Bgir%3Dyes%3Bitag%3D244%3Blmt%3D1783294454779902/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRAIgPo9S18PyaIDTP8emuoQZ4Lr5J_BC4norZ-y6nOLm7LECIGJIGDzEPiIPC8qRKaXwLGwQdzV15rjHtSi1K6p_l6jY/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRgIhAIR1th__zlCkooyzz8_h_QguLkKUX4nlOFOgTZzf74zWAiEAvyG4GAQ36MXyOhokCQJeJ8ZbndVVfozc93YrlmLE4Pw%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 813.214,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "quality": 7,
+      "has_drm": false,
+      "width": 854,
+      "height": 480,
+      "vcodec": "vp09.00.30.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 813.214,
+      "resolution": "854x480",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "606 - 854x480"
+    },
+    {
+      "filesize": 475010331,
+      "format_id": "244",
+      "format_note": "480p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 480,
+      "quality": 7.0,
+      "has_drm": false,
+      "tbr": 473.058,
+      "filesize_approx": 475009364,
+      "width": 854,
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=244&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=475010331&dur=8033.000&lmt=1783294454779902&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRgIhALfQMZe3LqMGSyX7-52XUxWLn2-75gyZMk4P1Fnw6-mXAiEA4T96I9ehDL7mG6oppa8YEu8bTbrLUD8M4qsHB2m30js%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "webm",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 473.058,
+      "resolution": "854x480",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "244 - 854x480 (480p)"
+    },
+    {
+      "filesize": 420677136,
+      "format_id": "397",
+      "format_note": "480p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 480,
+      "quality": 7.0,
+      "has_drm": false,
+      "tbr": 418.949,
+      "filesize_approx": 420677112,
+      "width": 854,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "av01.0.04M.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=397&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=420677136&dur=8032.999&lmt=1783355636937442&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=443G534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgGjyWsMB51lW732Y4Ls2QA1KT0deiS3O-fzXLse_dF30CIFIz7zQLWTUnBeTaxKYp4jdZ-H5k2H6-js49HMHM0a6q&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 418.949,
+      "resolution": "854x480",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "397 - 854x480 (480p)"
+    },
+    {
+      "filesize": 955362954,
+      "format_id": "136",
+      "format_note": "720p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 720,
+      "quality": 8.0,
+      "has_drm": false,
+      "tbr": 951.438,
+      "filesize_approx": 955362562,
+      "width": 1280,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=136&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=955362954&dur=8032.999&lmt=1783802593208681&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgRxVONffyoCzduXomEOOdJe-yQycvyYYrCvvgbREHkVkCIBqZN8rzRoQoDtsOnxeG_0EYSFSP6Jm92yBDxaY926Lu&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 951.438,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "136 - 1280x720 (720p)"
+    },
+    {
+      "filesize": 947943729,
+      "format_id": "247",
+      "format_note": "720p",
+      "source_preference": -1,
+      "fps": 30,
+      "height": 720,
+      "quality": 8.0,
+      "has_drm": false,
+      "tbr": 944.049,
+      "filesize_approx": 947943202,
+      "width": 1280,
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=247&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=947943729&dur=8033.000&lmt=1783294447251312&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgXSPekhPCAqohWymbvIVHKI0Cprb-ZslcGodsIKMFTEMCIQCEyErR9ZV7aEO9tzmhv7sdsQENuvuxRYlLUBVJyF5RtA%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "webm",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 944.049,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "247 - 1280x720 (720p)"
+    },
+    {
+      "format_id": "311",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/311/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D1663447555%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D298%3Blmt%3D1783802536710063/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRAIgCbJPDeKTmnR7dmtOtsEzqXjbrKftDX38oouAZJH4c3ECIHbEJdS4_zOnZ2oSxnyxgebsXV-tu2f1lugcLnLeDNYu/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRgIhANCDZu9HqBrhsReL6jpgG6_vc5i-qu7QrhFylnr8-VtXAiEA415ybPlGKtufCJkooxfBGmlG4hQIex-xlO84QwDnmjw%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 2740.382,
+      "ext": "mp4",
+      "fps": 60.0,
+      "protocol": "m3u8_native",
+      "quality": 8,
+      "has_drm": false,
+      "width": 1280,
+      "height": 720,
+      "vcodec": "avc1.4D4020",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 2740.382,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "311 - 1280x720"
+    },
+    {
+      "filesize": 1663447555,
+      "format_id": "298",
+      "format_note": "720p60",
+      "source_preference": -1,
+      "fps": 60,
+      "height": 720,
+      "quality": 8.0,
+      "has_drm": false,
+      "tbr": 1656.614,
+      "filesize_approx": 1663447325,
+      "width": 1280,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.4D4020",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=298&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=1663447555&dur=8032.999&lmt=1783802536710063&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgaccsOG8mdV75ZBA_Cb4QwZ7oJD4_9Abx0bJz04zzefYCIQCOXznc7Wks76L-aXhZ-sKXTW7aP40--8iTLj9L58G0tw%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 1656.614,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "298 - 1280x720 (720p60)"
+    },
+    {
+      "format_id": "612",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/612/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D1578095042%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D302%3Blmt%3D1783291466970144/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAMQQrEGKfN0Yy5ILM_Q9EnqsVHKA3PLBfpiOARvm9f-uAiBf80An-jKusfrP1SE-0BgkHweHl_-TRwgV9Bq6mb6MSw%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRgIhAMsfk8q-PqNricUyywSri19TNws0ustWdkj3mQKeL9P_AiEA1nNGJC6cSskBu3Yx66rTDf4u87FRWscYFUWR66l4urE%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 2212.528,
+      "ext": "mp4",
+      "fps": 60.0,
+      "protocol": "m3u8_native",
+      "quality": 8,
+      "has_drm": false,
+      "width": 1280,
+      "height": 720,
+      "vcodec": "vp09.00.40.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 2212.528,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "612 - 1280x720"
+    },
+    {
+      "filesize": 1578095042,
+      "format_id": "302",
+      "format_note": "720p60",
+      "source_preference": -1,
+      "fps": 60,
+      "height": 720,
+      "quality": 8.0,
+      "has_drm": false,
+      "tbr": 1571.612,
+      "filesize_approx": 1578094703,
+      "width": 1280,
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=302&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=1578095042&dur=8032.999&lmt=1783291466970144&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgRpG__bryh0fmkCDlweAv1MfdPexAfx5J4Q7WRxHV55kCIQCYiLnVyg1NYmzRJT909E9zwJwXSZI1pqgFwoRjNb8hVQ%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "webm",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 1571.612,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "302 - 1280x720 (720p60)"
+    },
+    {
+      "filesize": 846025344,
+      "format_id": "398",
+      "format_note": "720p60",
+      "source_preference": -1,
+      "fps": 60,
+      "height": 720,
+      "quality": 8.0,
+      "has_drm": false,
+      "tbr": 842.549,
+      "filesize_approx": 846024409,
+      "width": 1280,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "av01.0.08M.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=398&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=846025344&dur=8032.999&lmt=1783355649633436&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=443G534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgX7hgVym9gnxMB2KfbvSoNA170nW8M-gHuTqGMfeBdwQCIEJ9_r6Vyu004yu_BJ4-95_GitLU2ASuMWjx85DEZ2NR&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 842.549,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "398 - 1280x720 (720p60)"
+    },
+    {
+      "format_id": "312",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/312/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D3188388878%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D299%3Blmt%3D1783802704737447/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAL5mo5joySbn8YRMKq1OjQp0Cxs6WFXDNEefJsLWDNdkAiBMLmpTZL2XjZDBcLMcPrcM7yHCvQQHXJzk1PZsaZ40nQ%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAJBozChVonSInzkyxehEnzAmN66-lfnJ8hnaq4qNxquFAiA6LbgCvPxL3Iu-k4TIVf0LNII18eYcTdJBTswdEk5Lcw%3D%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 5044.303,
+      "ext": "mp4",
+      "fps": 60.0,
+      "protocol": "m3u8_native",
+      "quality": 9,
+      "has_drm": false,
+      "width": 1920,
+      "height": 1080,
+      "vcodec": "avc1.64002A",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 5044.303,
+      "resolution": "1920x1080",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "312 - 1920x1080"
+    },
+    {
+      "filesize": 3188388878,
+      "format_id": "299",
+      "format_note": "1080p60",
+      "source_preference": -1,
+      "fps": 60,
+      "height": 1080,
+      "quality": 9.0,
+      "has_drm": false,
+      "tbr": 3175.291,
+      "filesize_approx": 3188388678,
+      "width": 1920,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "avc1.64002A",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=299&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=3188388878&dur=8032.999&lmt=1783802704737447&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRgIhAK-INyGBnyTGDW1Er5zGqJEbpSmz6P5ph4sdRnRaOD-FAiEAyD1_MSP0plTKWT0-nGARlIOh6nK12Sms2A4rCFXxKFA%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 3175.291,
+      "resolution": "1920x1080",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "299 - 1920x1080 (1080p60)"
+    },
+    {
+      "format_id": "617",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/itag/617/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/wft/1/sgovp/clen%3D3618501422%3Bdur%3D8032.999%3Bgir%3Dyes%3Bitag%3D303%3Blmt%3D1783305489261409/rqh/1/hls_chunk_host/rr5---sn-42u-i5oly.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/252/met/1796226085,/mh/36/mm/31,26/mn/sn-42u-i5oly,sn-oguesndl/ms/au,onr/mv/m/mvi/5/pl/24/rms/au,au/force_finished/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/playlist_type/CLEAN/dover/13/txp/4432534/epbp/1/mt/1796225663/fvip/4/short_key/1/keepalive/yes/fexp/51565115,52338434,52390981/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,wft,sgovp,rqh,xpc,force_finished,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRAIgfJGkqvdxoen2IHFpdC8kLuzCp7jxVICfvdiG2WRCEaICIDpthKOKzkyL7fpNHXIumpErl9LHEgdh24X3N5kBlH3y/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps/lsig/APaTxxMwRQIhALmGtq62wkq274TTqwcBhRHhVwZRjnH6Z45Ko545AO4IAiAtJaRCcgQ2i8bW3fuAU1SmFGo8I2LarmLnB3M1tIkBCw%3D%3D/playlist/index.m3u8",
+      "manifest_url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1796247685/ei/JTwQa_acGImAvcAPrt-84AM/ip/[IP_REMOVED]/id/87b4608b02dcd39e/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr5---sn-42u-i5oly.googlevideo.com/cps/252/met/1796226085%2C/mh/36/mm/31%2C26/mn/sn-42u-i5oly%2Csn-oguesndl/ms/au%2Conr/mv/m/mvi/5/pl/24/rms/au%2Cau/hfr/1/force_finished/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/initcwndbps/2683875/bui/AZFAFb8kxH548t88WzLG9EolC632YT8AN_N6reXr1rd00kmMtXNuIWjHY5iZEHfrb7SAzcMORdy0rtp3/spc/nfZ8Zpje0YYI0PlrH7g1tXoveqTjLKK5L2GRXCXJhiRI48n2D0-oqxbOxS2pyPQ/vprv/1/go/1/rqh/5/epbp/1/mt/1796225663/fvip/4/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52338434%2C52390981/dover/13/itag/0/playlist_type/CLEAN/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cforce_finished%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAKicWvXQiAMtWxIh8MmPM5y5VWkO7ytxnIJ6rlSoR0wDAiEAvSmTZXgBd2mYm4DQHE1sEcmfn-coPtuKAl8g518O298%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgDn81rp_Y9kuhv-M-s-w5QVV__kRC_Yfou92xePmQ78ICIQDTVvsglNvyWi2W_kIsrxcYhQRN9_pnhdPvKl7HpSeLOA%3D%3D/file/index.m3u8",
+      "tbr": 4363.218,
+      "ext": "mp4",
+      "fps": 60.0,
+      "protocol": "m3u8_native",
+      "quality": 9,
+      "has_drm": false,
+      "width": 1920,
+      "height": 1080,
+      "vcodec": "vp09.00.41.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1796226080,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 4363.218,
+      "resolution": "1920x1080",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "617 - 1920x1080"
+    },
+    {
+      "filesize": 3618501422,
+      "format_id": "303",
+      "format_note": "1080p60",
+      "source_preference": -1,
+      "fps": 60,
+      "height": 1080,
+      "quality": 9.0,
+      "has_drm": false,
+      "tbr": 3603.636,
+      "filesize_approx": 3618500548,
+      "width": 1920,
+      "language_preference": -1,
+      "ext": "webm",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "webm_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=303&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=3618501422&dur=8032.999&lmt=1783305489261409&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=4432534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgPwkJ-UaH-Xtyc_UD3iVnOjML9xbCSKiN4jswfy-ViP4CIQC1Iba-j6kqU3aqBFl0iUf5oZb2My6anA3gmwa0R7M5Gw%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "webm",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 3603.636,
+      "resolution": "1920x1080",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "303 - 1920x1080 (1080p60)"
+    },
+    {
+      "filesize": 1782282139,
+      "format_id": "399",
+      "format_note": "1080p60",
+      "source_preference": -1,
+      "fps": 60,
+      "height": 1080,
+      "quality": 9.0,
+      "has_drm": false,
+      "tbr": 1774.96,
+      "filesize_approx": 1782281488,
+      "width": 1920,
+      "language_preference": -1,
+      "ext": "mp4",
+      "vcodec": "av01.0.09M.08",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=399&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278%2C298%2C299%2C302%2C303%2C394%2C395%2C396%2C397%2C398%2C399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=video%2Fmp4&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=1782282139&dur=8032.999&lmt=1783355556837115&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=443G534&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIhAOk_Fr0-fxHNSIo2eehEfo-sHSL5g_017jXi51DdIGnqAiAkJnuC0_8eiM0t-ToeTFAAzgKLtcaI8oTBNLUnj3C3xw%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+      "available_at": 1796226087,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 1774.96,
+      "resolution": "1920x1080",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "399 - 1920x1080 (1080p60)"
+    }
+  ],
+  "thumbnails": [
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/3.jpg",
+      "preference": -37,
+      "id": "0"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/3.webp",
+      "preference": -36,
+      "id": "1"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/2.jpg",
+      "preference": -35,
+      "id": "2"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/2.webp",
+      "preference": -34,
+      "id": "3"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/1.jpg",
+      "preference": -33,
+      "id": "4"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/1.webp",
+      "preference": -32,
+      "id": "5"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/mq3.jpg",
+      "preference": -31,
+      "id": "6"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/mq3.webp",
+      "preference": -30,
+      "id": "7"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/mq2.jpg",
+      "preference": -29,
+      "id": "8"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/mq2.webp",
+      "preference": -28,
+      "id": "9"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/mq1.jpg",
+      "preference": -27,
+      "id": "10"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/mq1.webp",
+      "preference": -26,
+      "id": "11"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hq3.jpg",
+      "preference": -25,
+      "id": "12"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/hq3.webp",
+      "preference": -24,
+      "id": "13"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hq2.jpg",
+      "preference": -23,
+      "id": "14"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/hq2.webp",
+      "preference": -22,
+      "id": "15"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hq1.jpg",
+      "preference": -21,
+      "id": "16"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/hq1.webp",
+      "preference": -20,
+      "id": "17"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/sd3.jpg",
+      "preference": -19,
+      "id": "18"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/sd3.webp",
+      "preference": -18,
+      "id": "19"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/sd2.jpg",
+      "preference": -17,
+      "id": "20"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/sd2.webp",
+      "preference": -16,
+      "id": "21"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/sd1.jpg",
+      "preference": -15,
+      "id": "22"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/sd1.webp",
+      "preference": -14,
+      "id": "23"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/default.jpg",
+      "preference": -13,
+      "id": "24"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/default.webp",
+      "preference": -12,
+      "id": "25"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/mqdefault.jpg",
+      "preference": -11,
+      "id": "26"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/mqdefault.jpg?v=6a491601",
+      "height": 180,
+      "width": 320,
+      "preference": -11,
+      "id": "27",
+      "resolution": "320x180"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/mqdefault.webp",
+      "preference": -10,
+      "id": "28"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/0.jpg",
+      "preference": -9,
+      "id": "29"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/0.webp",
+      "preference": -8,
+      "id": "30"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hqdefault.jpg",
+      "preference": -7,
+      "id": "31"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hqdefault.jpg?sqp=-oaymwEbCKgBEF5IVfKriqkDDggBFQAAiEIYAXABwAEG&rs=AOn4CLADkITZZzEvbE2SBSI0AvSZtkG5cQ",
+      "height": 94,
+      "width": 168,
+      "preference": -7,
+      "id": "32",
+      "resolution": "168x94"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hqdefault.jpg?sqp=-oaymwEbCMQBEG5IVfKriqkDDggBFQAAiEIYAXABwAEG&rs=AOn4CLAdCWifWf8dsf4VfHwvS0Aeu4tK0g",
+      "height": 110,
+      "width": 196,
+      "preference": -7,
+      "id": "33",
+      "resolution": "196x110"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXmrUzCpjA8e6wE9rkrN_I6ZD-7g",
+      "height": 138,
+      "width": 246,
+      "preference": -7,
+      "id": "34",
+      "resolution": "246x138"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPvarLiXOpkdtQ6JBfXgukVvBjxA",
+      "height": 188,
+      "width": 336,
+      "preference": -7,
+      "id": "35",
+      "resolution": "336x188"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hqdefault.jpg?v=6a491601",
+      "height": 360,
+      "width": 480,
+      "preference": -7,
+      "id": "36",
+      "resolution": "480x360"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/hqdefault.webp",
+      "preference": -6,
+      "id": "37"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/sddefault.jpg",
+      "preference": -5,
+      "id": "38"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/sddefault.webp",
+      "preference": -4,
+      "id": "39"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hq720.jpg",
+      "preference": -3,
+      "id": "40"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/hq720.jpg?v=6a491601",
+      "height": 720,
+      "width": 1280,
+      "preference": -3,
+      "id": "41",
+      "resolution": "1280x720"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/hq720.webp",
+      "preference": -2,
+      "id": "42"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/h7RgiwLc054/maxresdefault.jpg",
+      "height": 1080,
+      "width": 1920,
+      "preference": -1,
+      "id": "43",
+      "resolution": "1920x1080"
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/h7RgiwLc054/maxresdefault.webp",
+      "preference": 0,
+      "id": "44"
+    }
+  ],
+  "thumbnail": "https://i.ytimg.com/vi/h7RgiwLc054/maxresdefault.jpg",
+  "description": "",
+  "channel_id": "UCzUNASdzI4PV5SlqtYwAkKQ",
+  "channel_url": "https://www.youtube.com/channel/UCzUNASdzI4PV5SlqtYwAkKQ",
+  "duration": 8033,
+  "view_count": 299426,
+  "age_limit": 0,
+  "webpage_url": "https://www.youtube.com/watch?v=h7RgiwLc054",
+  "categories": [
+    "Entertainment"
+  ],
+  "tags": [],
+  "playable_in_embed": true,
+  "live_status": "was_live",
+  "media_type": "livestream",
+  "release_timestamp": 1783206012,
+  "_format_sort_fields": [
+    "quality",
+    "res",
+    "fps",
+    "hdr:12",
+    "source",
+    "vcodec",
+    "channels",
+    "acodec",
+    "lang",
+    "proto"
+  ],
+  "subtitles": {
+    "live_chat": [
+      {
+        "url": "https://www.youtube.com/watch?v=h7RgiwLc054&bpctr=9999999999&has_verified=1",
+        "video_id": "h7RgiwLc054",
+        "ext": "json",
+        "protocol": "youtube_live_chat_replay"
+      }
+    ]
+  },
+  "comment_count": 137,
+  "heatmap": [
+    {
+      "start_time": 0.0,
+      "end_time": 80.34,
+      "value": 0.741045244048643
+    },
+    {
+      "start_time": 80.34,
+      "end_time": 160.68,
+      "value": 1.0
+    },
+    {
+      "start_time": 160.68,
+      "end_time": 241.02,
+      "value": 0.3647791875127327
+    },
+    {
+      "start_time": 241.02,
+      "end_time": 321.36,
+      "value": 0.2020537629205308
+    },
+    {
+      "start_time": 321.36,
+      "end_time": 401.7,
+      "value": 0.0851635397769569
+    },
+    {
+      "start_time": 401.7,
+      "end_time": 482.04,
+      "value": 0.3135980324980725
+    },
+    {
+      "start_time": 482.04,
+      "end_time": 562.38,
+      "value": 0.022800583018311803
+    },
+    {
+      "start_time": 562.38,
+      "end_time": 642.72,
+      "value": 0.14960350141005338
+    },
+    {
+      "start_time": 642.72,
+      "end_time": 723.06,
+      "value": 0.07941291463141548
+    },
+    {
+      "start_time": 723.06,
+      "end_time": 803.4,
+      "value": 0.26421213117263764
+    },
+    {
+      "start_time": 803.4,
+      "end_time": 883.74,
+      "value": 0.0233636861731314
+    },
+    {
+      "start_time": 883.74,
+      "end_time": 964.08,
+      "value": 0.18975879591090272
+    },
+    {
+      "start_time": 964.08,
+      "end_time": 1044.42,
+      "value": 0.04051393271587412
+    },
+    {
+      "start_time": 1044.42,
+      "end_time": 1124.76,
+      "value": 0.013741895554335666
+    },
+    {
+      "start_time": 1124.76,
+      "end_time": 1205.1,
+      "value": 0.29800676102090123
+    },
+    {
+      "start_time": 1205.1,
+      "end_time": 1285.44,
+      "value": 0.06729339338715083
+    },
+    {
+      "start_time": 1285.44,
+      "end_time": 1365.78,
+      "value": 0.0932707918321356
+    },
+    {
+      "start_time": 1365.78,
+      "end_time": 1446.12,
+      "value": 0.06233536335432989
+    },
+    {
+      "start_time": 1446.12,
+      "end_time": 1526.46,
+      "value": 0.19022534591345436
+    },
+    {
+      "start_time": 1526.46,
+      "end_time": 1606.8,
+      "value": 0.16352823772408842
+    },
+    {
+      "start_time": 1606.8,
+      "end_time": 1687.14,
+      "value": 0.02847427360838397
+    },
+    {
+      "start_time": 1687.14,
+      "end_time": 1767.48,
+      "value": 0.02410444028442745
+    },
+    {
+      "start_time": 1767.48,
+      "end_time": 1847.82,
+      "value": 0.08187001080857315
+    },
+    {
+      "start_time": 1847.82,
+      "end_time": 1928.16,
+      "value": 0.010382771655473372
+    },
+    {
+      "start_time": 1928.16,
+      "end_time": 2008.5,
+      "value": 0.1653294796478017
+    },
+    {
+      "start_time": 2008.5,
+      "end_time": 2088.84,
+      "value": 0.01720360836562441
+    },
+    {
+      "start_time": 2088.84,
+      "end_time": 2169.18,
+      "value": 0.14470733079000658
+    },
+    {
+      "start_time": 2169.18,
+      "end_time": 2249.52,
+      "value": 0.14979733010478147
+    },
+    {
+      "start_time": 2249.52,
+      "end_time": 2329.86,
+      "value": 0.29418733199259617
+    },
+    {
+      "start_time": 2329.86,
+      "end_time": 2410.2,
+      "value": 0.02228701111732842
+    },
+    {
+      "start_time": 2410.2,
+      "end_time": 2490.54,
+      "value": 0.1724723978271986
+    },
+    {
+      "start_time": 2490.54,
+      "end_time": 2570.88,
+      "value": 0.12935901054063292
+    },
+    {
+      "start_time": 2570.88,
+      "end_time": 2651.22,
+      "value": 0.024863254150528494
+    },
+    {
+      "start_time": 2651.22,
+      "end_time": 2731.56,
+      "value": 0.2312620515001283
+    },
+    {
+      "start_time": 2731.56,
+      "end_time": 2811.9,
+      "value": 0.09622335262980114
+    },
+    {
+      "start_time": 2811.9,
+      "end_time": 2892.24,
+      "value": 0.5439092188974499
+    },
+    {
+      "start_time": 2892.24,
+      "end_time": 2972.58,
+      "value": 0.28544880596077604
+    },
+    {
+      "start_time": 2972.58,
+      "end_time": 3052.92,
+      "value": 0.19519546647686054
+    },
+    {
+      "start_time": 3052.92,
+      "end_time": 3133.26,
+      "value": 0.4339000284783323
+    },
+    {
+      "start_time": 3133.26,
+      "end_time": 3213.6,
+      "value": 0.10052229666358102
+    },
+    {
+      "start_time": 3213.6,
+      "end_time": 3293.94,
+      "value": 0.33706799557566425
+    },
+    {
+      "start_time": 3293.94,
+      "end_time": 3374.28,
+      "value": 0.22594221804262465
+    },
+    {
+      "start_time": 3374.28,
+      "end_time": 3454.62,
+      "value": 0.03582858597034031
+    },
+    {
+      "start_time": 3454.62,
+      "end_time": 3534.96,
+      "value": 0.28740762399772996
+    },
+    {
+      "start_time": 3534.96,
+      "end_time": 3615.3,
+      "value": 0.10024902405797918
+    },
+    {
+      "start_time": 3615.3,
+      "end_time": 3695.64,
+      "value": 0.004718785807325362
+    },
+    {
+      "start_time": 3695.64,
+      "end_time": 3775.98,
+      "value": 0.0652516335499715
+    },
+    {
+      "start_time": 3775.98,
+      "end_time": 3856.32,
+      "value": 0.05067024455122702
+    },
+    {
+      "start_time": 3856.32,
+      "end_time": 3936.66,
+      "value": 0.1351772932307543
+    },
+    {
+      "start_time": 3936.66,
+      "end_time": 4017.0,
+      "value": 0.015555332565109384
+    },
+    {
+      "start_time": 4017.0,
+      "end_time": 4097.34,
+      "value": 0.1353579858301453
+    },
+    {
+      "start_time": 4097.34,
+      "end_time": 4177.68,
+      "value": 0.30790095927809497
+    },
+    {
+      "start_time": 4177.68,
+      "end_time": 4258.02,
+      "value": 0.5108803986939908
+    },
+    {
+      "start_time": 4258.02,
+      "end_time": 4338.36,
+      "value": 0.29337764664874966
+    },
+    {
+      "start_time": 4338.36,
+      "end_time": 4418.7,
+      "value": 0.0572390906510438
+    },
+    {
+      "start_time": 4418.7,
+      "end_time": 4499.04,
+      "value": 0.6041426454105634
+    },
+    {
+      "start_time": 4499.04,
+      "end_time": 4579.38,
+      "value": 0.09817603035012133
+    },
+    {
+      "start_time": 4579.38,
+      "end_time": 4659.72,
+      "value": 0.30912993509770864
+    },
+    {
+      "start_time": 4659.72,
+      "end_time": 4740.06,
+      "value": 0.17717226841764924
+    },
+    {
+      "start_time": 4740.06,
+      "end_time": 4820.4,
+      "value": 0.38112972910244225
+    },
+    {
+      "start_time": 4820.4,
+      "end_time": 4900.74,
+      "value": 0.05552727302901753
+    },
+    {
+      "start_time": 4900.74,
+      "end_time": 4981.08,
+      "value": 0.12695938240429155
+    },
+    {
+      "start_time": 4981.08,
+      "end_time": 5061.42,
+      "value": 0.027442301198290397
+    },
+    {
+      "start_time": 5061.42,
+      "end_time": 5141.76,
+      "value": 0.09465778100115886
+    },
+    {
+      "start_time": 5141.76,
+      "end_time": 5222.1,
+      "value": 0.04976777008821934
+    },
+    {
+      "start_time": 5222.1,
+      "end_time": 5302.44,
+      "value": 0.10912518443168152
+    },
+    {
+      "start_time": 5302.44,
+      "end_time": 5382.78,
+      "value": 0.11975515610989877
+    },
+    {
+      "start_time": 5382.78,
+      "end_time": 5463.12,
+      "value": 0.46893770174468924
+    },
+    {
+      "start_time": 5463.12,
+      "end_time": 5543.46,
+      "value": 0.08260268555587749
+    },
+    {
+      "start_time": 5543.46,
+      "end_time": 5623.8,
+      "value": 0.19188771782785138
+    },
+    {
+      "start_time": 5623.8,
+      "end_time": 5704.14,
+      "value": 0.2492035624368164
+    },
+    {
+      "start_time": 5704.14,
+      "end_time": 5784.48,
+      "value": 0.0589434752581977
+    },
+    {
+      "start_time": 5784.48,
+      "end_time": 5864.82,
+      "value": 0.03945135377395314
+    },
+    {
+      "start_time": 5864.82,
+      "end_time": 5945.16,
+      "value": 0.09863803689856941
+    },
+    {
+      "start_time": 5945.16,
+      "end_time": 6025.5,
+      "value": 0.04328108636763116
+    },
+    {
+      "start_time": 6025.5,
+      "end_time": 6105.84,
+      "value": 0.15886863088171876
+    },
+    {
+      "start_time": 6105.84,
+      "end_time": 6186.18,
+      "value": 0.018612744497119048
+    },
+    {
+      "start_time": 6186.18,
+      "end_time": 6266.52,
+      "value": 0.13368268693336152
+    },
+    {
+      "start_time": 6266.52,
+      "end_time": 6346.86,
+      "value": 0.16369891191212968
+    },
+    {
+      "start_time": 6346.86,
+      "end_time": 6427.2,
+      "value": 0.12025830087876581
+    },
+    {
+      "start_time": 6427.2,
+      "end_time": 6507.54,
+      "value": 0.10118303655595685
+    },
+    {
+      "start_time": 6507.54,
+      "end_time": 6587.88,
+      "value": 0.07646653217092007
+    },
+    {
+      "start_time": 6587.88,
+      "end_time": 6668.22,
+      "value": 0.0
+    },
+    {
+      "start_time": 6668.22,
+      "end_time": 6748.56,
+      "value": 0.28650429407265254
+    },
+    {
+      "start_time": 6748.56,
+      "end_time": 6828.9,
+      "value": 0.18616790832708774
+    },
+    {
+      "start_time": 6828.9,
+      "end_time": 6909.24,
+      "value": 0.3165801732730818
+    },
+    {
+      "start_time": 6909.24,
+      "end_time": 6989.58,
+      "value": 0.0933449889089818
+    },
+    {
+      "start_time": 6989.58,
+      "end_time": 7069.92,
+      "value": 0.1421910556478932
+    },
+    {
+      "start_time": 7069.92,
+      "end_time": 7150.26,
+      "value": 0.5427894380584676
+    },
+    {
+      "start_time": 7150.26,
+      "end_time": 7230.6,
+      "value": 0.4917159572029816
+    },
+    {
+      "start_time": 7230.6,
+      "end_time": 7310.94,
+      "value": 0.597093333791861
+    },
+    {
+      "start_time": 7310.94,
+      "end_time": 7391.28,
+      "value": 0.9282093949867128
+    },
+    {
+      "start_time": 7391.28,
+      "end_time": 7471.62,
+      "value": 0.26283168153588066
+    },
+    {
+      "start_time": 7471.62,
+      "end_time": 7551.96,
+      "value": 0.18933619764846593
+    },
+    {
+      "start_time": 7551.96,
+      "end_time": 7632.3,
+      "value": 0.04622319151777801
+    },
+    {
+      "start_time": 7632.3,
+      "end_time": 7712.64,
+      "value": 0.29429131815973647
+    },
+    {
+      "start_time": 7712.64,
+      "end_time": 7792.98,
+      "value": 0.26841955977522675
+    },
+    {
+      "start_time": 7792.98,
+      "end_time": 7873.32,
+      "value": 0.01708606787724625
+    },
+    {
+      "start_time": 7873.32,
+      "end_time": 7953.66,
+      "value": 0.046248247051286405
+    },
+    {
+      "start_time": 7953.66,
+      "end_time": 8034.0,
+      "value": 0.5288892059801628
+    }
+  ],
+  "like_count": 9316,
+  "channel": "Met Channel / 小森めと ",
+  "channel_follower_count": 850000,
+  "channel_is_verified": true,
+  "uploader": "Met Channel / 小森めと ",
+  "uploader_id": "@Met_Komori",
+  "uploader_url": "https://www.youtube.com/@Met_Komori",
+  "upload_date": "20260705",
+  "timestamp": 1783214557,
+  "availability": "public",
+  "webpage_url_basename": "watch",
+  "webpage_url_domain": "youtube.com",
+  "extractor": "youtube",
+  "extractor_key": "Youtube",
+  "display_id": "h7RgiwLc054",
+  "fulltitle": "【 ニチアサ 】みなさん、朝ですよ【 ぶいすぽっ！ / 小森めと 】",
+  "duration_string": "2:13:53",
+  "release_date": "20260704",
+  "release_year": 2026,
+  "is_live": false,
+  "was_live": true,
+  "epoch": 1796226090,
+  "asr": 48000,
+  "filesize": 130195711,
+  "format_id": "251",
+  "format_note": "medium",
+  "source_preference": -1,
+  "audio_channels": 2,
+  "quality": 3.0,
+  "has_drm": false,
+  "tbr": 129.659,
+  "filesize_approx": 130194832,
+  "language": "ja",
+  "language_preference": -1,
+  "ext": "mkv",
+  "vcodec": "none",
+  "acodec": "opus",
+  "container": "webm_dash",
+  "url": "https://rr5---sn-42u-i5oly.googlevideo.com/videoplayback?expire=1796247684&ei=JDwQa-mXK5Wrpt8P7YqIkA8&id=o-AGC5Qqq7cVZ0WLyXkiAQYrzZb-W3stGyI6lCn0OyQR2S&itag=251&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=192&met=1796226084%2C&mh=36&mm=31%2C26&mn=sn-42u-i5oly%2Csn-oguesndl&ms=au%2Conr&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=2683875&bui=AZFAFb_MJPTm2M--epViOhwxeKxqAljLJSRJVl-aLRAhNlEoYsIZwtO5Y0XisTHnAK3kfjDXclRsUIKX&spc=nfZ8ZpCzFhF3iAkprZjLmh8VaBA&vprv=1&svpuc=1&mime=audio%2Fwebm&ns=W1zayMv691UuCyXozdpkH98a&rqh=1&gir=yes&clen=130195711&dur=8033.061&lmt=1783214924449790&mt=1796225663&fvip=4&epbp=1&keepalive=yes&lmw=1&fexp=51565115%2C52338434%2C52390981&c=TVHTML5&sefc=1&txp=3308224&n=ZBwyyADtFOE5jw&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgJrilLqkylRXavoN8dN0wtImF4r4E7HTTE5VZJ3MEXSsCIDomWPwzXVXhGaFCOF0zF_4j7gpkxFwCfPsQYaIXFRSG&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgByzCSfY3UiZb4LySi4oa0lrdudoNaODGwhi1_Qvgf44CIQChJa57rFGaCuvVM0M-WQR4U7vMyXFcCf9vlhkDg92-pg%3D%3D",
+  "available_at": 1796226087,
+  "downloader_options": {
+    "http_chunk_size": 10485760
+  },
+  "protocol": "https",
+  "audio_ext": "webm",
+  "video_ext": "none",
+  "vbr": 0,
+  "abr": 129.659,
+  "resolution": "audio only",
+  "http_headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-us,en;q=0.5",
+    "Sec-Fetch-Mode": "navigate"
+  },
+  "format": "mkv",
+  "_type": "video",
+  "_version": {
+    "version": "2026.12.02.020153",
+    "release_git_head": "c94b12cfca51865df354335706c0db0a7983e2c9",
+    "repository": "yt-dlp/yt-dlp-nightly-builds"
+  }
+}
