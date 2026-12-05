@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""將 yt-dlp 的 *.live_chat.json (JSONL) 批次轉為聊天文本；有正文的 SC 標記金額。"""
+"""將 yt-dlp 的 *.live_chat.json (JSONL) 批次轉為聊天文本；保留相對時間，有正文的 SC 標記金額。"""
 
 import argparse
 import json
 import re
 from pathlib import Path
 
-DEFAULT_DIRECTORY = Path(r"H:\yt-dlp\output\NA")
+DEFAULT_DIRECTORY = Path(__file__).resolve().parent
 
 
 def one_line(value: str) -> str:
@@ -31,6 +31,22 @@ def get_message(renderer: dict) -> str:
     return one_line(simple_text) if isinstance(simple_text, str) else ""
 
 
+def get_timestamp(renderer: dict) -> str:
+    """將 timestampText.simpleText 統一為 H:MM:SS，保留負號。"""
+    data = renderer.get("timestampText", {})
+    value = data.get("simpleText", "") if isinstance(data, dict) else ""
+    if not isinstance(value, str):
+        return ""
+    match = re.fullmatch(r"(-?)(?:(\d+):)?(\d+):(\d{2})", value.strip())
+    if not match:
+        return ""
+    sign, hours, minutes, seconds = match.groups()
+    total = int(hours or 0) * 3600 + int(minutes) * 60 + int(seconds)
+    h, remainder = divmod(total, 3600)
+    m, sec = divmod(remainder, 60)
+    return f"{sign}{h}:{m:02d}:{sec:02d}"
+
+
 def extract_chat_lines(record: dict):
     replay = record.get("replayChatItemAction", {})
     if not isinstance(replay, dict):
@@ -46,8 +62,8 @@ def extract_chat_lines(record: dict):
         if not isinstance(item, dict):
             continue
 
-        # 普通聊天：使用者名稱：內容
-        # 有文字的 Super Chat：使用者名稱【SC 金額】：內容
+        # 普通聊天：時間 使用者名稱：內容
+        # 有文字的 Super Chat：時間 使用者名稱【SC 金額】：內容
         # 無文字的 SC（以及純表情消息）不輸出。
         for renderer_type, renderer in item.items():
             if not isinstance(renderer, dict):
@@ -63,15 +79,18 @@ def extract_chat_lines(record: dict):
             if not name or not message:
                 continue
 
+            timestamp = get_timestamp(renderer)
+            prefix = f"{timestamp} " if timestamp else ""
+
             if renderer_type == "liveChatPaidMessageRenderer":
                 amount_data = renderer.get("purchaseAmountText", {})
                 amount = (amount_data.get("simpleText", "")
                           if isinstance(amount_data, dict) else "")
                 amount = one_line(amount) if isinstance(amount, str) else ""
                 label = f"【SC {amount}】" if amount else "【SC】"
-                yield f"{name}{label}：{message}"
+                yield f"{prefix}{name}{label}：{message}"
             else:
-                yield f"{name}：{message}"
+                yield f"{prefix}{name}：{message}"
 
 
 def convert_file(input_file: Path) -> tuple[int, int]:
