@@ -1,0 +1,81 @@
+{
+  "id": "843763392",
+  "title": "モイ！iPhoneからキャス配信中 -",
+  "description": "ぽたくを愛し愛され養われるために生まれた部屋が汚いVTuber(@Vspo77)所属。 引きこもり検定1級。mama(@atikix) #一ノ瀬の絵(活動に使わせていただくことがあります)配信その他タグ #ぽたく通信(@uruhasub)",
+  "thumbnail": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/c0/ce/324acec0-1-s.jpg?__t=1796533327",
+  "timestamp": 1796528961,
+  "uploader_id": "uruha_ichinose",
+  "duration": 4307.0,
+  "view_count": 11089,
+  "is_live": false,
+  "formats": [
+    {
+      "format_id": "156",
+      "url": "https://dl193234.twitcasting.tv/tc.vod.v2/v1/streams/843763392.0.2.1.1796533346/hls/v0/media.m3u8",
+      "manifest_url": "https://dl193234.twitcasting.tv/tc.vod.v2/v1/streams/843763392.0.2/hls/master.m3u8?k=%2Ftc.vod%2Fv%2F843763392.0.2-1796559426-1796588226-4bc562fe-ad1a19efd6866a47&spm=1",
+      "tbr": 156.638,
+      "ext": "mp4",
+      "protocol": "m3u8_native",
+      "has_drm": false,
+      "vcodec": "avc1.42c01e",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": "SDR",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "cookies": "hl=en; Domain=.twitcasting.tv; Path=/; Expires=1811748659",
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate",
+        "Origin": "https://twitcasting.tv",
+        "Referer": "https://twitcasting.tv/"
+      },
+      "format": "156 - unknown"
+    }
+  ],
+  "http_headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/[IP_REMOVED] Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-us,en;q=0.5",
+    "Sec-Fetch-Mode": "navigate",
+    "Origin": "https://twitcasting.tv",
+    "Referer": "https://twitcasting.tv/"
+  },
+  "webpage_url": "https://twitcasting.tv/uruha_ichinose/movie/843763392",
+  "webpage_url_basename": "843763392",
+  "webpage_url_domain": "twitcasting.tv",
+  "extractor": "TwitCasting",
+  "extractor_key": "TwitCasting",
+  "thumbnails": [
+    {
+      "url": "https://imagegw03.twitcasting.tv/image3/image.twitcasting.tv/image157_1/c0/ce/324acec0-1-s.jpg?__t=1796533327",
+      "id": "0"
+    }
+  ],
+  "display_id": "843763392",
+  "fulltitle": "モイ！iPhoneからキャス配信中 -",
+  "duration_string": "1:11:47",
+  "upload_date": "20261206",
+  "epoch": 1796559448,
+  "format_id": "156",
+  "url": "https://dl193234.twitcasting.tv/tc.vod.v2/v1/streams/843763392.0.2.1.1796533346/hls/v0/media.m3u8",
+  "manifest_url": "https://dl193234.twitcasting.tv/tc.vod.v2/v1/streams/843763392.0.2/hls/master.m3u8?k=%2Ftc.vod%2Fv%2F843763392.0.2-1796559426-1796588226-4bc562fe-ad1a19efd6866a47&spm=1",
+  "tbr": 156.638,
+  "ext": "mp4",
+  "protocol": "m3u8_native",
+  "has_drm": false,
+  "vcodec": "avc1.42c01e",
+  "acodec": "mp4a.40.2",
+  "dynamic_range": "SDR",
+  "video_ext": "mp4",
+  "audio_ext": "none",
+  "cookies": "hl=en; Domain=.twitcasting.tv; Path=/; Expires=1811748659",
+  "format": "156 - unknown",
+  "_type": "video",
+  "_version": {
+    "version": "2026.12.02.233149",
+    "release_git_head": "74783ff0fa868813bbecce7f9ba6e1c964e4ca8d",
+    "repository": "yt-dlp/yt-dlp-nightly-builds"
+  }
+}
