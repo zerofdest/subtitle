@@ -1,0 +1,47 @@
+VIDEO_ID=idI9Ovc5I2A
+crispasr 0.8.61 (git 66a7e093, Release) [backends: cpu,cuda]
+ggml_cuda_init: CUDA minor version mismatch — compiled 13.2, runtime 13.5. This usually works but may cause subtle issues.
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 16275 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti, compute capability 12.0, VMM: yes, VRAM: 16275 MiB
+crispasr: auto-detected backend 'cohere_v2' from 'I:\_models\cohere-transcribe-2-q8_0.gguf'
+cohere_v2: encoder 48 x d=1280, decoder 8 x d=1024 (8/4 heads), vocab 16384, 14 languages, backend CUDA0
+cohere_v2: max chunk 35 s, trim=0
+cohere_v2: options: direct_conv=0 gqa_broadcast=0 batch=8 batch_beam=1 graph_cache=0 flash=0 cross_f16=0
+cohere_v2: options: kstep=0 kstep_pipe=0 view_kv=0 kstep_batch=0 step_cache=0 enc_flash=0 fused_glu=0 fused_qkv=0 fused_gate_up=0 metal_q8_0_nsg=default cpu_blas=0
+crispasr: audio: 406208216 samples (25388.0 s) @ 16000 Hz, 6 threads
+cohere_v2: repetitive decode at 2633.00-2665.30 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 3831.20-3862.60 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 3924.00-3958.00 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 4672.60-4705.80 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 5328.60-5358.90 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 7030.70-7064.10 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 7064.10-7094.60 s; decoded again in 4 parts
+cohere_v2: repetitive decode at 7258.40-7289.50 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 7453.30-7487.90 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 8815.30-8847.80 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 13724.20-13758.80 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 14016.10-14047.80 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 15236.40-15271.10 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 16444.50-16476.10 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 16609.10-16640.20 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 17563.00-17597.70 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 19100.20-19130.70 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 19291.10-19322.30 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 19322.30-19355.70 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 19355.70-19386.20 s; decoded again in 5 parts
+cohere_v2: repetitive decode at 19420.80-19450.80 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 19581.10-19611.50 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 19611.50-19646.10 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 20063.10-20097.80 s; decoded again in 3 parts
+cohere_v2: repetitive decode at 20129.60-20161.20 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 20257.70-20290.40 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 20648.40-20681.40 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 22476.10-22506.30 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 22790.10-22823.80 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 22950.00-22984.80 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 23538.60-23572.80 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 23738.20-23772.40 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 23867.60-23901.10 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 23901.10-23935.30 s; decoded again in 2 parts
+cohere_v2: repetitive decode at 24030.80-24063.70 s; replaced by one beam-5 retry
+cohere_v2: repetitive decode at 24355.00-24388.70 s; decoded again in 2 parts
